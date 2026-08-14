@@ -1,0 +1,62 @@
+[
+  {
+    "id": "t01",
+    "type": "arithmetic",
+    "question": "A farmer has 24 animals consisting of chickens and cows. The animals have 68 legs altogether. Chickens have 2 legs and cows have 4 legs. How many cows are there?",
+    "gold_answer": "10"
+  },
+  {
+    "id": "t02",
+    "type": "arithmetic",
+    "question": "A baker sold 18 muffins in the morning and 25 muffins in the afternoon. Each muffin costs 2 dollars. How much money did the bakery make?",
+    "gold_answer": "86"
+  },
+  {
+    "id": "t03",
+    "type": "arithmetic",
+    "question": "A train travels 60 kilometers in one hour. How far will it travel in 3 hours and then another 25 kilometers?",
+    "gold_answer": "205"
+  },
+  {
+    "id": "t04",
+    "type": "commonsense",
+    "question": "Yes or no: Would a wooden pencil typically float in water?",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "t05",
+    "type": "commonsense",
+    "question": "Is the following sentence plausible? \"Lionel Messi scored a touchdown in the Super Bowl.\"",
+    "gold_answer": "no"
+  },
+  {
+    "id": "t06",
+    "type": "commonsense",
+    "question": "Where would someone most likely go if they wanted to buy groceries?\nOptions: (a) supermarket (b) airport (c) stadium (d) desert",
+    "gold_answer": "(a) supermarket"
+  },
+  {
+    "id": "t07",
+    "type": "symbolic",
+    "question": "Take the last letters of the words in \"Albert Einstein\" and concatenate them.",
+    "gold_answer": "tn"
+  },
+  {
+    "id": "t08",
+    "type": "symbolic",
+    "question": "A coin is heads up. Alice flips the coin. Bob flips the coin. Is the coin still heads up?",
+    "gold_answer": "yes"
+  },
+  {
+    "id": "t09",
+    "type": "symbolic",
+    "question": "Take the last letters of the words in \"Harry Potter\" and concatenate them.",
+    "gold_answer": "yr"
+  },
+  {
+    "id": "t10",
+    "type": "arithmetic",
+    "question": "Liam has 4 boxes of crayons. Each box contains 12 crayons. He gives 10 crayons to his sister. How many crayons does he have left?",
+    "gold_answer": "38"
+  }
+]

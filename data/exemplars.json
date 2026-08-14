@@ -1,0 +1,58 @@
+[
+  {
+    "id": "e01",
+    "type": "arithmetic",
+    "question": "Roger has 5 tennis balls. He buys 2 more cans of tennis balls. Each can has 3 tennis balls. How many tennis balls does he have now?",
+    "answer": "11",
+    "chain_of_thought": "Roger started with 5 balls. Each can contains 3 tennis balls. 2 cans contain 2 × 3 = 6 tennis balls. Total tennis balls = 5 + 6 = 11. The answer is 11."
+  },
+  {
+    "id": "e02",
+    "type": "arithmetic",
+    "question": "The cafeteria had 23 apples. If they used 20 to make lunch and bought 6 more, how many apples do they have?",
+    "answer": "9",
+    "chain_of_thought": "The cafeteria started with 23 apples. They used 20, so 23 - 20 = 3 apples remained. They bought 6 more apples, so 3 + 6 = 9. The answer is 9."
+  },
+  {
+    "id": "e03",
+    "type": "commonsense",
+    "question": "Sammy wanted to go to where the people were. Where might he go?\nOptions: (a) race track (b) populated areas (c) desert (d) apartment (e) roadblock",
+    "answer": "(b) populated areas",
+    "chain_of_thought": "Sammy wants to go where many people are present. Populated areas contain many people, while the other options do not necessarily have many people. The answer is (b) populated areas."
+  },
+  {
+    "id": "e04",
+    "type": "commonsense",
+    "question": "Yes or no: Would a pear sink in water?",
+    "answer": "no",
+    "chain_of_thought": "A pear has a density lower than water. Objects with lower density than water float. Therefore, a pear would float and would not sink. The answer is no."
+  },
+  {
+    "id": "e05",
+    "type": "symbolic",
+    "question": "Take the last letters of the words in \"Lady Gaga\" and concatenate them.",
+    "answer": "ya",
+    "chain_of_thought": "The last letter of Lady is y. The last letter of Gaga is a. Concatenating them gives ya. The answer is ya."
+  },
+  {
+    "id": "e06",
+    "type": "symbolic",
+    "question": "A coin is heads up. Maybelle flips the coin. Shalonda does not flip the coin. Is the coin still heads up?",
+    "answer": "no",
+    "chain_of_thought": "The coin starts heads up. Maybelle flips the coin once, which changes heads to tails. Shalonda does not flip it, so the coin remains tails. The answer is no."
+  },
+  {
+    "id": "e07",
+    "type": "arithmetic",
+    "question": "How many keystrokes are needed to type the numbers from 1 to 500?",
+    "answer": "1392",
+    "chain_of_thought": "Numbers 1 to 9 contain 9 digits. Numbers 10 to 99 contain 90 × 2 = 180 digits. Numbers 100 to 500 contain 401 × 3 = 1203 digits. Total = 9 + 180 + 1203 = 1392. The answer is 1392."
+  },
+  {
+    "id": "e08",
+    "type": "symbolic",
+    "question": "Take the last letters of the words in \"Elon Musk\" and concatenate them.",
+    "answer": "nk",
+    "chain_of_thought": "The last letter of Elon is n. The last letter of Musk is k. Concatenating them gives nk. The answer is nk."
+  }
+]
